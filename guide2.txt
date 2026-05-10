@@ -1,0 +1,25 @@
+Step 1: Create the file
+Open your terminal and create a new C file using a text editor like nano or gedit:
+nano program.c
+
+Step 2: Paste and Save
+Paste the code I provided into the editor. Press CTRL+O then Enter to save, and CTRL+X to exit.
+
+Step 3: Compile the code
+Use the 'cc' command to compile your C file:
+cc program.c
+
+Step 4: Run the program
+After successful compilation, an output file named 'a.out' is generated. Run it by typing:
+./a.out
+
+Step 5: Demonstration of Input
+The program will now wait for your input. 
+Example for Knapsack:
+1. When it says "Enter number of items:", type '3' and press Enter.
+2. For "Enter weight and value for item 1:", type '10 60' and press Enter.
+3. Repeat for other items.
+4. For "Enter knapsack capacity:", type '50' and press Enter.
+
+Step 6: View Results
+The program will immediately print the line-by-line output showing the calculations and the final result.
